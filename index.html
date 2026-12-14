@@ -204,6 +204,20 @@ form{padding:26px 20px}
 .reveal{opacity:1;transform:none}
 html{scroll-behavior:auto}
 }
+
+/* fix mobile: foto nao pode grudar sobre o texto (bug iPhone) */
+section[id]{scroll-margin-top:88px}
+@media(max-width:960px){
+.valores-grid{gap:40px}
+.valores .foto-real{position:relative;top:auto;transform:rotate(-.8deg);margin:20px 4px 0}
+.vida-grid{gap:40px;margin-top:26px}
+.vida .foto-real{position:relative;transform:rotate(.8deg);margin:20px 4px 0}
+.equipe-selo{max-width:calc(100% - 12px)}
+}
+@media(max-width:560px){
+.valores-grid,.vida-grid{gap:36px}
+.foto-legenda{left:12px;right:12px;bottom:12px}
+}
 </style>
 </head>
 <body>
